@@ -1,0 +1,130 @@
+{
+  "profile": {
+    "name": "Nahereen Pathan",
+    "fullName": "Nahereen Rashid Pathan",
+    "role": "Backend & AI developer",
+    "headline": "I build backend systems and AI features that keep working after the demo.",
+    "intro": "Final-year B.Tech student in Computer Science & Design at K.K. Wagh IEER, Nashik. I design REST APIs with FastAPI and PostgreSQL, move slow work into Celery and Redis, and connect LLMs to real products. Three of my projects are live right now. You can open them and use them.",
+    "availability": "Open to entry-level software and backend engineering roles",
+    "location": "Nashik, Maharashtra, India",
+    "photo": "/images/nahereen-profile.jpg",
+    "photoAlt": "Portrait of Nahereen Pathan in a pink shirt",
+    "email": "nahereenpathan2208@gmail.com",
+    "phone": "+91 8799953350",
+    "github": "https://github.com/nahereenpathan",
+    "linkedin": "https://www.linkedin.com/in/nahereen-pathan-9a4ab6283",
+    "resume": "/Nahereen_Pathan_Resume.pdf",
+    "about": [
+      "I like the backend side of software: designing APIs, modelling data, and making slow work happen in the background so the app stays fast. Most of my projects use FastAPI, PostgreSQL with SQLAlchemy and Alembic, and Celery with Redis.",
+      "I also build with LLMs. I have used the Gemini API, LangChain and LangGraph for idea research, code review and meeting assistance, including a retrieval pipeline over meeting transcripts with pgvector.",
+      "I practise data structures and algorithms in Java, because a clear grasp of time and space costs makes backend code better."
+    ]
+  },
+  "projects": [
+    {
+      "id": "idealens",
+      "name": "IdeaLens",
+      "title": "LLM-Based Idea Research and Analysis Platform",
+      "period": "May – June 2026",
+      "summary": "Analyses and validates a product idea through research, patent analysis and AI-generated recommendations.",
+      "points": [
+        "REST APIs in FastAPI with PostgreSQL, SQLAlchemy models and Alembic migrations for ideas, analysis results and reports.",
+        "Long LLM research jobs run in Celery workers with Redis, so the app stays responsive while a report is being built.",
+        "JWT authentication and a React.js interface that presents the insights and recommendations."
+      ],
+      "stack": ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Celery", "Redis", "JWT", "React.js", "Gemini API"],
+      "live": "https://llm-idea-research-platform.vercel.app",
+      "github": "https://github.com/nahereenpathan/llm-idea-research-platform",
+      "health": "https://idealens-api.onrender.com/health",
+      "demo": {"email": "demo.recruiter@idealens.app", "password": "Demo@12345"}
+    },
+    {
+      "id": "intent-review",
+      "name": "Intent-Aware Code Review",
+      "title": "Intent-Aware Code Review using AST Analysis and LLMs",
+      "period": "July 2026",
+      "summary": "Reviews code against what the problem actually asked for, such as \"O(n) time\" or \"no recursion\", not just whether it runs.",
+      "points": [
+        "Tree-sitter AST parsing for Python, Java and C++ detects loops, recursion and loop nesting depth.",
+        "AST findings and the problem statement go to an LLM, which flags constraint violations, estimates time complexity, scores intent alignment and suggests optimized code.",
+        "FastAPI with Pydantic validation, and a React + TypeScript review dashboard."
+      ],
+      "stack": ["FastAPI", "Pydantic", "Tree-sitter", "Gemini API", "React.js", "TypeScript", "Tailwind CSS"],
+      "live": "https://intent-aware-review.vercel.app",
+      "github": "https://github.com/nahereenpathan/intent-aware-review",
+      "health": "https://intent-review-api.onrender.com/health",
+      "demo": null
+    },
+    {
+      "id": "convomind",
+      "name": "ConvoMind",
+      "title": "ConvoMind – Your AI Meeting Assistant",
+      "period": "Aug 2026",
+      "summary": "Turns a meeting recording into a transcript, a summary, key decisions and action items, and lets you ask questions about past meetings.",
+      "points": [
+        "Asynchronous pipeline with Celery and Redis: transcription, summarisation and embedding run in the background, so long meetings don't block the app.",
+        "Retrieval-augmented chat: transcript chunks are embedded with Gemini and searched with pgvector cosine similarity before the LLM answers.",
+        "PostgreSQL for meetings and results, JWT-secured access, and a React.js interface."
+      ],
+      "stack": ["FastAPI", "PostgreSQL", "pgvector", "RAG", "Celery", "Redis", "SQLAlchemy", "JWT", "React.js", "Gemini API"],
+      "live": "https://convomind-apps.vercel.app",
+      "github": "https://github.com/nahereenpathan/ConvoMind",
+      "health": "https://convomind-api.onrender.com/health",
+      "demo": {"email": "demo.recruiter@convomind.app", "password": "Demo@12345"}
+    }
+  ],
+  "skills": [
+    {"group": "Backend", "items": ["FastAPI", "REST API design", "Celery", "JWT authentication", "Pydantic", "Python"]},
+    {"group": "Databases", "items": ["PostgreSQL", "MySQL", "Redis", "SQLAlchemy", "Alembic", "pgvector"]},
+    {"group": "AI and LLMs", "items": ["Gemini API", "LangChain", "LangGraph", "RAG", "AST analysis", "NLP"]},
+    {"group": "Frontend", "items": ["React.js", "JavaScript", "HTML", "CSS"]},
+    {"group": "Problem solving", "items": ["Data structures and algorithms in Java", "Java", "DBMS", "Cloud computing (AWS)"]},
+    {"group": "Tools", "items": ["Git and GitHub", "Swagger UI", "Postman", "VS Code", "Render", "Vercel"]}
+  ],
+  "timeline": [
+    {
+      "period": "July 2023 – Present",
+      "title": "B.Tech, Computer Science & Design",
+      "place": "K.K. Wagh Institute of Engineering Education and Research, Nashik",
+      "detail": "CGPA 8.0 / 10. Coursework in DBMS and cloud computing."
+    },
+    {
+      "period": "Sep 2024 – Oct 2024",
+      "title": "Web Development Intern",
+      "place": "Prodigy Infotech (remote)",
+      "detail": "Built responsive pages with HTML, CSS and JavaScript, including form validation and event handling."
+    },
+    {
+      "period": "June 2022 – June 2023",
+      "title": "Higher Secondary Certificate (Class XII)",
+      "place": "Vainteya Jr. College of Science, Niphad",
+      "detail": "76.83%"
+    },
+    {
+      "period": "June 2020 – June 2021",
+      "title": "Secondary School Certificate (Class X)",
+      "place": "Vainteya Vidyalaya, Niphad",
+      "detail": "97.40%"
+    }
+  ],
+  "certifications": [
+    {"name": "Getting started with Generative AI Badge", "date": "18 Nov 2026"},
+    {"name": "AWS Academy Graduate – Cloud Foundations – Training Badge", "date": "30 March 2026"},
+    {"name": "Web Designing (HTML, CSS) – MKCL iLike", "date": "13 March 2025"},
+    {"name": "Digital Marketing Mastery: Strategy, Analytics and Execution – MKCL iLike", "date": "13 March 2025"}
+  ],
+  "achievements": [
+    {"image": "/images/achievement-1.jpg", "title": "1st prize, Elocution Competition", "detail": "IEI Students' Chapter, KKWIEER", "alt": "Nahereen receiving the 1st prize trophy and certificate at the IEI Students' Chapter elocution competition"},
+    {"image": "/images/achievement-2.jpg", "title": "Best UI/UX Design", "detail": "MSPA Q3 activity, Department of Computer Science & Design", "alt": "Nahereen receiving the Best UI/UX Design award on stage"},
+    {"image": "/images/hackathon-competition.jpg", "title": "Hackathon project demo", "detail": "Presenting our project to evaluators at KKWIEER", "alt": "Nahereen and her team demonstrating their project to evaluators at a hackathon"},
+    {"image": "/images/achievement-6.jpg", "title": "State-level elocution, VIJIGISHA 2025", "detail": "ISTE Students' Chapter", "alt": "Nahereen speaking at a podium at the VIJIGISHA state-level elocution competition"},
+    {"image": "/images/achievement-5.jpg", "title": "Design thinking for project SARAL", "detail": "Empathy map and problem formulation, Department of CS&D", "alt": "Nahereen and her team presenting an empathy map and mind map for project SARAL"},
+    {"image": "/images/achievement-4.jpg", "title": "Research & development recognition", "detail": "Institutional R&D session, KKWIEER", "alt": "Nahereen and her team being recognised on stage at an R&D session"},
+    {"image": "/images/achievement-3.jpg", "title": "VR and interaction lab", "detail": "Hands-on work in the advanced computing lab", "alt": "Nahereen trying a virtual reality headset and controllers in a lab"}
+  ],
+  "otherAwards": [
+    "1st prize, Late MP G. H. Deshpande Elocution Competition, Nashik Education Society",
+    "Yoga competition, divisional level",
+    "Participant, CAMPUS TO CORPORATE 4.0"
+  ]
+}

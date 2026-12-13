@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: portfolio-api
+    runtime: python
+    plan: free
+    # No rootDir: the backend reads ../content/portfolio.json, so the whole repo is needed.
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: CORS_ORIGINS
+        sync: false
