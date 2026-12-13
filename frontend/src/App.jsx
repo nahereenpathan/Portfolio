@@ -38,7 +38,7 @@ export default function App() {
           <p>© {new Date().getFullYear()} {profile.fullName}</p>
           <p>
             Built with React and FastAPI.{' '}
-            <a href="https://github.com/nahereenpathan/portfolio">Read the source</a>
+            <a href="https://github.com/nahereenpathan/Portfolio">Read the source</a>
           </p>
         </div>
       </footer>
