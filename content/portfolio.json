@@ -12,7 +12,7 @@
     "email": "nahereenpathan2208@gmail.com",
     "phone": "+91 8799953350",
     "github": "https://github.com/nahereenpathan",
-    "linkedin": "https://www.linkedin.com/in/nahereen-pathan-9a4ab6283",
+    "linkedin": "https://www.linkedin.com/in/nahereen-pathan",
     "resume": "/Nahereen_Pathan_Resume.pdf",
     "about": [
       "I like the backend side of software: designing APIs, modelling data, and making slow work happen in the background so the app stays fast. Most of my projects use FastAPI, PostgreSQL with SQLAlchemy and Alembic, and Celery with Redis.",
