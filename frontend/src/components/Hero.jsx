@@ -3,7 +3,6 @@ export default function Hero({ profile }) {
     <section className="hero" id="top">
       <div className="wrap hero-grid">
         <div className="hero-text">
-          <p className="hero-role">{profile.role} in {profile.location}</p>
           <h1 className="hero-name">
             <span>Nahereen</span>
             <span>Pathan</span>

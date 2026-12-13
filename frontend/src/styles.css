@@ -94,7 +94,6 @@ code { font-family: var(--mono); font-size: 0.86em; }
   align-items: start;
 }
 .hero-text { grid-area: text; }
-.hero-role { color: var(--sage); font-weight: 600; margin-bottom: 14px; }
 .hero-name {
   display: grid;
   font-weight: 800;
