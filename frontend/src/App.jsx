@@ -36,10 +36,6 @@ export default function App() {
       <footer className="footer">
         <div className="wrap footer-row">
           <p>© {new Date().getFullYear()} {profile.fullName}</p>
-          <p>
-            Built with React and FastAPI.{' '}
-            <a href="https://github.com/nahereenpathan/Portfolio">Read the source</a>
-          </p>
         </div>
       </footer>
     </>
