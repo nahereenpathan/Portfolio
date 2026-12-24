@@ -47,8 +47,8 @@ export default function Projects({ projects, status }) {
       <div className="wrap">
         <h2 className="section-title" id="projects-title">Projects</h2>
         <p className="section-lede">
-          Each one is deployed: a FastAPI backend on Render, a React frontend on Vercel, and PostgreSQL on Neon
-          where it needs a database.
+          Each one is deployed and live: a FastAPI backend on Render, with a separate React frontend on Vercel
+          where the project has one.
         </p>
         <div className="project-list">
           {projects.map((p) => (

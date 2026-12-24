@@ -22,21 +22,38 @@
   },
   "projects": [
     {
-      "id": "idealens",
-      "name": "IdeaLens",
-      "title": "LLM-Based Idea Research and Analysis Platform",
-      "period": "May – June 2026",
-      "summary": "Analyses and validates a product idea through research, patent analysis and AI-generated recommendations.",
+      "id": "multi-agent-support",
+      "name": "Multi-Agent Customer Support",
+      "title": "Enterprise Multi-Agent Customer Support System",
+      "period": "Dec 2026",
+      "summary": "A support assistant where specialised agents handle order status, company policy and refund questions, and a human approves every refund.",
       "points": [
-        "REST APIs in FastAPI with PostgreSQL, SQLAlchemy models and Alembic migrations for ideas, analysis results and reports.",
-        "Long LLM research jobs run in Celery workers with Redis, so the app stays responsive while a report is being built.",
-        "JWT authentication and a React.js interface that presents the insights and recommendations."
+        "LangGraph workflow with supervisor, order, policy, approval and answer agents that route each order, policy and refund query.",
+        "Pinecone-based policy retrieval and conversation memory, input guardrails with NeMo Guardrails, and an agent execution trace.",
+        "Human-in-the-loop approval that pauses the workflow before a refund request is decided."
       ],
-      "stack": ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Celery", "Redis", "JWT", "React.js", "Gemini API"],
-      "live": "https://llm-idea-research-platform.vercel.app",
-      "github": "https://github.com/nahereenpathan/llm-idea-research-platform",
-      "health": "https://idealens-api.onrender.com/health",
-      "demo": {"email": "demo.recruiter@idealens.app", "password": "Demo@12345"}
+      "stack": ["Python", "FastAPI", "LangGraph", "Gemini API", "Pinecone", "NeMo Guardrails", "PostgreSQL", "Render"],
+      "live": "https://enterprise-multi-agent-customer-support.onrender.com",
+      "github": "https://github.com/nahereenpathan/Enterprise-Multi-Agent-Customer-Support-Systems",
+      "health": "https://enterprise-multi-agent-customer-support.onrender.com/api/health",
+      "demo": null
+    },
+    {
+      "id": "atlas",
+      "name": "ATLAS",
+      "title": "ATLAS – Enterprise AI Knowledge Assistant",
+      "period": "Dec 2026",
+      "summary": "A RAG assistant that answers questions from company documents and shows the sources behind each answer.",
+      "points": [
+        "Retrieval-augmented answers from uploaded company documents, with the supporting sources shown next to each answer.",
+        "Ingestion for PDF, DOCX, TXT and Markdown files, with embeddings stored in Pinecone.",
+        "Input and output guardrails, an approval flow for action requests, and a metrics view."
+      ],
+      "stack": ["Python", "FastAPI", "LangGraph", "Gemini API", "Pinecone", "RAG", "PostgreSQL", "Render"],
+      "live": "https://atlas-enterprise-ai-n0mo.onrender.com",
+      "github": "https://github.com/nahereenpathan/ATLAS-Enterprise-AI",
+      "health": "https://atlas-enterprise-ai-n0mo.onrender.com/health/live",
+      "demo": null
     },
     {
       "id": "intent-review",
@@ -54,23 +71,6 @@
       "github": "https://github.com/nahereenpathan/intent-aware-review",
       "health": "https://intent-review-api.onrender.com/health",
       "demo": null
-    },
-    {
-      "id": "convomind",
-      "name": "ConvoMind",
-      "title": "ConvoMind – Your AI Meeting Assistant",
-      "period": "Aug 2026",
-      "summary": "Turns a meeting recording into a transcript, a summary, key decisions and action items, and lets you ask questions about past meetings.",
-      "points": [
-        "Asynchronous pipeline with Celery and Redis: transcription, summarisation and embedding run in the background, so long meetings don't block the app.",
-        "Retrieval-augmented chat: transcript chunks are embedded with Gemini and searched with pgvector cosine similarity before the LLM answers.",
-        "PostgreSQL for meetings and results, JWT-secured access, and a React.js interface."
-      ],
-      "stack": ["FastAPI", "PostgreSQL", "pgvector", "RAG", "Celery", "Redis", "SQLAlchemy", "JWT", "React.js", "Gemini API"],
-      "live": "https://convomind-apps.vercel.app",
-      "github": "https://github.com/nahereenpathan/ConvoMind",
-      "health": "https://convomind-api.onrender.com/health",
-      "demo": {"email": "demo.recruiter@convomind.app", "password": "Demo@12345"}
     }
   ],
   "skills": [
@@ -108,10 +108,10 @@
     }
   ],
   "certifications": [
-    {"name": "Getting started with Generative AI Badge", "date": "18 Nov 2026"},
+    {"name": "Fundamentals of Agents – Hugging Face Agents Course (Unit 1)", "date": "16 Dec 2026"},
+    {"name": "Getting Started with Generative AI Badge", "date": "18 Nov 2026"},
     {"name": "AWS Academy Graduate – Cloud Foundations – Training Badge", "date": "30 March 2026"},
-    {"name": "Web Designing (HTML, CSS) – MKCL iLike", "date": "13 March 2025"},
-    {"name": "Digital Marketing Mastery: Strategy, Analytics and Execution – MKCL iLike", "date": "13 March 2025"}
+    {"name": "Web Designing (HTML, CSS) – MKCL iLike", "date": "13 March 2025"}
   ],
   "achievements": [
     {"image": "/images/achievement-1.jpg", "title": "1st prize, Elocution Competition", "detail": "IEI Students' Chapter, KKWIEER", "alt": "Nahereen receiving the 1st prize trophy and certificate at the IEI Students' Chapter elocution competition"},
