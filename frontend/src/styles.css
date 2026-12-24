@@ -109,8 +109,8 @@ code { font-family: var(--mono); font-size: 0.86em; }
 .hero-photo { grid-area: photo; margin: 0; }
 .hero-photo img {
   width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%;
-  border-radius: 18px 18px 120px 18px;
-  background: var(--sage-soft);
+  /* The photo has a transparent background, so the page colour shows behind it. */
+  background: transparent;
 }
 
 
@@ -249,7 +249,7 @@ code { font-family: var(--mono); font-size: 0.86em; }
   body { font-size: 16px; }
   .skill-groups { gap: 28px 20px; }
   .skill-group ul { font-size: 15px; }
-  .hero-photo img { aspect-ratio: 1 / 1.05; object-position: 50% 22%; border-radius: 18px 18px 80px 18px; }
+  .hero-photo img { aspect-ratio: 1 / 1.05; object-position: 50% 22%; }
   .contact-list div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .contact-list dd { overflow-wrap: break-word; }
   .form-row { grid-template-columns: minmax(0, 1fr); }
