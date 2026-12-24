@@ -46,10 +46,6 @@ export default function Projects({ projects, status }) {
     <section className="section projects" id="projects" aria-labelledby="projects-title">
       <div className="wrap">
         <h2 className="section-title" id="projects-title">Projects</h2>
-        <p className="section-lede">
-          Each one is deployed and live: a FastAPI backend on Render, with a separate React frontend on Vercel
-          where the project has one.
-        </p>
         <div className="project-list">
           {projects.map((p) => (
             <article className="project" key={p.id} aria-labelledby={`${p.id}-name`}>
