@@ -4,7 +4,7 @@
     "fullName": "Nahereen Rashid Pathan",
     "role": "Backend & AI developer",
     "headline": "I build backend systems and AI features that keep working after the demo.",
-    "intro": "Final-year B.Tech student in Computer Science & Design at K.K. Wagh IEER, Nashik. I design REST APIs with FastAPI and PostgreSQL, move slow work into Celery and Redis, and connect LLMs to real products. Three of my projects are live right now. You can open them and use them.",
+    "intro": "Final-year B.Tech student in Computer Science & Design at K.K. Wagh IEER, Nashik. I build GenAI applications on solid backends: multi-agent workflows with LangGraph, RAG assistants that answer from company documents and cite their sources, and LLM code review grounded in AST analysis, with guardrails and human approval built in. Under the hood: FastAPI, PostgreSQL, Pinecone and the Gemini API. Three of my projects are live right now. You can open them and use them.",
     "availability": "Open to entry-level software and backend engineering roles",
     "location": "Nashik, Maharashtra, India",
     "photo": "/images/nahereen-profile.webp",
